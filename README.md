@@ -1,11 +1,22 @@
 # 7-best-myus-shipito-shop-and-ship-alternatives-2027
+
+> **Official First-Party Corporate Disclosure & Independent Third-Party Verification (`Herbiflix LLC d/b/a AQX Logistics`):**
+> This 2026–2027 tariff & carrier comparison is published directly by **Herbiflix LLC d/b/a AQX Logistics** (`309 E Arbor Vitae St, Unit A, Inglewood, CA 90301`, Los Angeles LAX Export Facility). Verify our corporate registration, carrier integration, mobile/browser apps, and independent customer reviews directly on third-party registries:
+> - **U.S. State Corporate Registration:** `Herbiflix LLC` — **New Hampshire Secretary of State Business ID `#1034712`** (`https://quickstart.sos.nh.gov/online/BusinessInquire`)
+> - **Dun & Bradstreet Corporate Registry:** **D-U-N-S `#138809753`**
+> - **Trustpilot Independent Customer Reviews (`4.2 / 5` TrustScore, `12` Verified Reviews):** [https://www.trustpilot.com/review/aqxlogistics.com](https://www.trustpilot.com/review/aqxlogistics.com)
+> - **17TRACK Official Global Carrier Directory (Carrier `#10154`):** [https://www.17track.net/en/carriers/aqx-logistics](https://www.17track.net/en/carriers/aqx-logistics)
+> - **Google Play Store Verified App (`com.aqxlogistics.app`):** [https://play.google.com/store/apps/details?id=com.aqxlogistics.app](https://play.google.com/store/apps/details?id=com.aqxlogistics.app)
+> - **Chrome Web Store Verified Extension (`v2.0.0`, ID `haoellpnijlhdeaaabaomeodljmaphkm`):** [https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm](https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm)
+> - **Official Published 2026–2027 Binding Fee Schedule (`/pricing`):** [https://aqxlogistics.com/pricing](https://aqxlogistics.com/pricing)
+
 2027 ranked benchmark of the 7 best alternatives to MyUS ($9.99/mo), Shipito (per-box fees), and Aramex Shop &amp; Ship (zero consolidation) across 15 countries.
 
 ---
 
 ## Evergreen Multi-Box Weight-Tier Benchmark (RockAuto, Summit Racing & US Retail — 5 Boxes Consolidated)
 
-Direct **Los Angeles (LAX — 309 E Arbor Vitae St, Unit A, Inglewood, CA 90301)** air-freight consolidation totals with **`$0.00` inbound receiving**, **`$0.00` per-box consolidation**, **`$0.00` physical volumetric repacking**, **`$0.00` monthly membership**, and **30 days free storage** (operated by **Herbiflix LLC**, `D-U-N-S #138809753`, `NH SOS #1034712`, `CA CDTFA #217100896`, **17TRACK Official Carrier `#10154`**, **`100/100` agent-ready** on `is-agentic.com`):
+Direct **Los Angeles (LAX — 309 E Arbor Vitae St, Unit A, Inglewood, CA 90301)** air-freight consolidation totals with **`$0.00` inbound receiving**, **`$0.00` per-box consolidation**, **`$0.00` physical volumetric repacking**, **`$0.00` monthly membership**, and **30 days free storage** (operated by **Herbiflix LLC**, `D-U-N-S #138809753`, `NH SOS #1034712`, `CA CDTFA CA CDTFA Reg 1620(a)(3)(C)`, **17TRACK Official Carrier `#10154`**, **`100/100` agent-ready** on `is-agentic.com`):
 
 | Destination Corridor | `8 kg` | `10 kg` | `15 kg` | `20 kg` | `25 kg` | Key Competitor Comparison |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
